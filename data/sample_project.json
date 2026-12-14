@@ -1,0 +1,192 @@
+{
+  "project": {
+    "id": "PRJ-001",
+    "name": "Pembangunan Gudang Penyimpanan Hasil Pertanian",
+    "description": "Pembangunan gudang penyimpanan hasil pertanian (jagung, kacang, dan hasil kebun) berukuran 12 x 24 m.",
+    "start_date": "2026-12-01",
+    "target_date": "2027-01-22",
+    "unit": "hari"
+  },
+  "activities": [
+    {
+      "id": "A",
+      "name": "Survei lokasi dan pengukuran",
+      "predecessors": [],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 5
+    },
+    {
+      "id": "B",
+      "name": "Desain gudang dan RAB",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 5,
+      "a": 4,
+      "m": 5,
+      "b": 8
+    },
+    {
+      "id": "C",
+      "name": "Pengurusan izin bangunan",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 6,
+      "a": 4,
+      "m": 6,
+      "b": 10
+    },
+    {
+      "id": "D",
+      "name": "Pengadaan material utama",
+      "predecessors": [
+        "B"
+      ],
+      "duration": 4,
+      "a": 3,
+      "m": 4,
+      "b": 7
+    },
+    {
+      "id": "E",
+      "name": "Pembersihan dan perataan lahan",
+      "predecessors": [
+        "C"
+      ],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 4
+    },
+    {
+      "id": "F",
+      "name": "Pekerjaan pondasi",
+      "predecessors": [
+        "D",
+        "E"
+      ],
+      "duration": 7,
+      "a": 6,
+      "m": 7,
+      "b": 10
+    },
+    {
+      "id": "G",
+      "name": "Struktur rangka baja dan kolom",
+      "predecessors": [
+        "F"
+      ],
+      "duration": 10,
+      "a": 8,
+      "m": 10,
+      "b": 14
+    },
+    {
+      "id": "H",
+      "name": "Pemasangan atap",
+      "predecessors": [
+        "G"
+      ],
+      "duration": 5,
+      "a": 4,
+      "m": 5,
+      "b": 8
+    },
+    {
+      "id": "I",
+      "name": "Pemasangan dinding",
+      "predecessors": [
+        "G"
+      ],
+      "duration": 6,
+      "a": 5,
+      "m": 6,
+      "b": 9
+    },
+    {
+      "id": "J",
+      "name": "Pengecoran lantai gudang",
+      "predecessors": [
+        "G"
+      ],
+      "duration": 5,
+      "a": 4,
+      "m": 5,
+      "b": 7
+    },
+    {
+      "id": "K",
+      "name": "Instalasi listrik dan penerangan",
+      "predecessors": [
+        "H",
+        "I"
+      ],
+      "duration": 4,
+      "a": 3,
+      "m": 4,
+      "b": 6
+    },
+    {
+      "id": "L",
+      "name": "Instalasi drainase dan air",
+      "predecessors": [
+        "F"
+      ],
+      "duration": 4,
+      "a": 3,
+      "m": 4,
+      "b": 6
+    },
+    {
+      "id": "M",
+      "name": "Pengadaan rak dan peralatan gudang",
+      "predecessors": [
+        "B"
+      ],
+      "duration": 8,
+      "a": 6,
+      "m": 8,
+      "b": 12
+    },
+    {
+      "id": "N",
+      "name": "Finishing dan pengecatan",
+      "predecessors": [
+        "I",
+        "J",
+        "K"
+      ],
+      "duration": 5,
+      "a": 4,
+      "m": 5,
+      "b": 7
+    },
+    {
+      "id": "O",
+      "name": "Pemasangan rak dan peralatan",
+      "predecessors": [
+        "L",
+        "M",
+        "N"
+      ],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 5
+    },
+    {
+      "id": "P",
+      "name": "Uji kelayakan dan serah terima",
+      "predecessors": [
+        "O"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    }
+  ]
+}

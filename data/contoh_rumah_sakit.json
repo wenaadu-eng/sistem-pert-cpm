@@ -1,0 +1,99 @@
+{
+  "project": {
+    "id": "CONTOH-RS",
+    "name": "Contoh Dosen: Konstruksi Rumah Sakit",
+    "description": "Contoh dari materi Meet 6 (Manajemen Proyek CPM-PERT). Target 18 hari.",
+    "start_date": "2026-12-01",
+    "target_date": "2026-12-19",
+    "unit": "hari"
+  },
+  "activities": [
+    {
+      "id": "A",
+      "name": "Membangun Komponen Internal",
+      "predecessors": [],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    },
+    {
+      "id": "B",
+      "name": "Memodifikasi atap",
+      "predecessors": [],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 4
+    },
+    {
+      "id": "C",
+      "name": "Membangun Tumpuan",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    },
+    {
+      "id": "D",
+      "name": "Memasang rangka",
+      "predecessors": [
+        "A",
+        "B"
+      ],
+      "duration": 4,
+      "a": 2,
+      "m": 4,
+      "b": 6
+    },
+    {
+      "id": "E",
+      "name": "Membangun Alat pembakar",
+      "predecessors": [
+        "C"
+      ],
+      "duration": 4,
+      "a": 1,
+      "m": 4,
+      "b": 7
+    },
+    {
+      "id": "F",
+      "name": "Memasang sistem kendali polusi",
+      "predecessors": [
+        "C"
+      ],
+      "duration": 3,
+      "a": 1,
+      "m": 2,
+      "b": 9
+    },
+    {
+      "id": "G",
+      "name": "Memasang alat pencegah polusi",
+      "predecessors": [
+        "D",
+        "E"
+      ],
+      "duration": 5,
+      "a": 3,
+      "m": 4,
+      "b": 11
+    },
+    {
+      "id": "H",
+      "name": "Memeriksa kerangka bangunan",
+      "predecessors": [
+        "F",
+        "G"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    }
+  ]
+}

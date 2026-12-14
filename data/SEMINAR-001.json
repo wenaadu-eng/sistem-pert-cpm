@@ -1,0 +1,146 @@
+{
+  "project": {
+    "id": "SEMINAR-001",
+    "name": "Penyelenggaraan Seminar Teknologi Informasi di Kampus",
+    "description": "Kegiatan seminar satu hari untuk mahasiswa, mulai dari proposal, perizinan, promosi, pelaksanaan, hingga laporan kegiatan.",
+    "start_date": "2027-01-04",
+    "target_date": "2027-01-29",
+    "unit": "hari"
+  },
+  "activities": [
+    {
+      "id": "A",
+      "name": "Menyusun proposal dan anggaran kegiatan",
+      "predecessors": [],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 5
+    },
+    {
+      "id": "B",
+      "name": "Mengurus izin kampus dan lokasi",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 4,
+      "a": 3,
+      "m": 4,
+      "b": 7
+    },
+    {
+      "id": "C",
+      "name": "Menghubungi dan konfirmasi pembicara",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 5,
+      "a": 3,
+      "m": 5,
+      "b": 8
+    },
+    {
+      "id": "D",
+      "name": "Membuat desain poster dan spanduk",
+      "predecessors": [
+        "A"
+      ],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 4
+    },
+    {
+      "id": "E",
+      "name": "Promosi dan pendaftaran peserta",
+      "predecessors": [
+        "B",
+        "D"
+      ],
+      "duration": 7,
+      "a": 5,
+      "m": 7,
+      "b": 10
+    },
+    {
+      "id": "F",
+      "name": "Mencetak poster, spanduk, dan sertifikat",
+      "predecessors": [
+        "D"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 4
+    },
+    {
+      "id": "G",
+      "name": "Pemesanan konsumsi sesuai jumlah peserta",
+      "predecessors": [
+        "E"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    },
+    {
+      "id": "H",
+      "name": "Persiapan ruangan dan peralatan",
+      "predecessors": [
+        "B"
+      ],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 5
+    },
+    {
+      "id": "I",
+      "name": "Gladi bersih",
+      "predecessors": [
+        "C",
+        "F",
+        "G",
+        "H"
+      ],
+      "duration": 1,
+      "a": 1,
+      "m": 1,
+      "b": 2
+    },
+    {
+      "id": "J",
+      "name": "Pelaksanaan seminar",
+      "predecessors": [
+        "I"
+      ],
+      "duration": 1,
+      "a": 1,
+      "m": 1,
+      "b": 2
+    },
+    {
+      "id": "K",
+      "name": "Penyusunan laporan kegiatan",
+      "predecessors": [
+        "J"
+      ],
+      "duration": 3,
+      "a": 2,
+      "m": 3,
+      "b": 5
+    },
+    {
+      "id": "L",
+      "name": "Evaluasi dan serah terima laporan",
+      "predecessors": [
+        "K"
+      ],
+      "duration": 2,
+      "a": 1,
+      "m": 2,
+      "b": 3
+    }
+  ]
+}

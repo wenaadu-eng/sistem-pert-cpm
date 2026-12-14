@@ -1,0 +1,7 @@
+streamlit>=1.67
+pandas
+jinja2
+matplotlib
+openpyxl
+reportlab
+pytest
